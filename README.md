@@ -184,6 +184,8 @@ Fixed versions come from the vendor advisory. Update before opening untrusted co
 - [GuardDog](https://github.com/DataDog/guarddog) - Detects malicious PyPI and npm packages before installation.
 - [vet](https://github.com/safedep/vet) - Checks open source dependencies against malicious package data.
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate that scans staged diffs for secrets, blocks destructive commands, scores test quality by mutation and detects flaky tests before merge.
+
 ## Research and Talks
 
 - [IDEsaster](https://maccarita.com/posts/idesaster/) - Ari Marzouk, December 2025. Over 30 issues in every AI IDE tested, built from normal IDE features such as workspace settings and remote JSON schemas.
