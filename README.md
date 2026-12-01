@@ -183,6 +183,7 @@ Fixed versions come from the vendor advisory. Update before opening untrusted co
 - [harden-runner](https://github.com/step-security/harden-runner) - Monitors and blocks network egress from GitHub Actions runners.
 - [GuardDog](https://github.com/DataDog/guarddog) - Detects malicious PyPI and npm packages before installation.
 - [vet](https://github.com/safedep/vet) - Checks open source dependencies against malicious package data.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate that scans staged diffs for secrets, blocks destructive commands, scores test quality by mutation and detects flaky tests before merge.
 
 ## Research and Talks
 
