@@ -169,6 +169,7 @@ Fixed versions come from the vendor advisory. Update before opening untrusted co
 - [skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) - Scans agent skills before installation.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Detects prompt injection and malicious patterns in agent skills.
 - [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - Red-teaming platform with MCP, skill and agent scans.
+- [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Rule-based local scanner that grades Claude Code, Codex and Cursor skill folders and reads MCP configs as data, flagging unpinned `npx` servers, literal secrets and home-directory arguments without starting the server.
 
 ### Sandboxes
 
