@@ -185,6 +185,7 @@ Fixed versions come from the vendor advisory. Update before opening untrusted co
 - [GuardDog](https://github.com/DataDog/guarddog) - Detects malicious PyPI and npm packages before installation.
 - [vet](https://github.com/safedep/vet) - Checks open source dependencies against malicious package data.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate that scans staged diffs for secrets, blocks destructive commands, scores test quality by mutation and detects flaky tests before merge.
+- [vars](https://github.com/helpvarsai-alt/vars) - Local safety guard for AI coding agents that snapshots the working tree, enforces a spend or time cap, restores files with undo, and scrubs secrets from logs.
 
 ## Research and Talks
 
