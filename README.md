@@ -185,6 +185,7 @@ Fixed versions come from the vendor advisory. Update before opening untrusted co
 - [GuardDog](https://github.com/DataDog/guarddog) - Detects malicious PyPI and npm packages before installation.
 - [vet](https://github.com/safedep/vet) - Checks open source dependencies against malicious package data.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate that scans staged diffs for secrets, blocks destructive commands, scores test quality by mutation and detects flaky tests before merge.
+- [agents-md-appsec-starter](https://github.com/cve-fix-playbook/agents-md-appsec-starter) - MIT-licensed `AGENTS.md` rulebooks and adapters for Claude Code, Cursor, and GitHub Copilot that constrain how coding agents remediate dependency CVEs, paired with an OSV-Scanner workflow that blocks PRs introducing new known vulnerabilities.
 
 ## Research and Talks
 
